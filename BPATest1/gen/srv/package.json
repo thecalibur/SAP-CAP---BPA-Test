@@ -1,0 +1,39 @@
+{
+  "name": "BPATest",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap-cloud-sdk/http-client": "^4.7.0",
+    "@sap-cloud-sdk/resilience": "^4.7.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9.9.3"
+  },
+  "cds": {
+    "requires": {
+      "bpa": {
+        "kind": "rest",
+        "credentials": {
+          "destination": "spa_process_destination"
+        }
+      },
+      "destinations": true,
+      "auth": "xsuaa",
+      "[production]": {
+        "auth": "xsuaa"
+      },
+      "[hybrid]": {
+        "auth": "xsuaa"
+      }
+    }
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

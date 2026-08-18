@@ -1,0 +1,26 @@
+{
+  "xsappname": "BPATest",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.jobscheduler",
+      "description": "jobscheduler",
+      "grant-as-authority-to-apps": [
+        "$XSSERVICENAME(job-scheduler)"
+      ]
+    }
+  ],
+  "attributes": [
+    
+  ],
+  "role-templates": [
+    {
+      "name": "jobscheduler",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.jobscheduler"
+      ],
+      "attribute-references": []
+    }
+  ]
+}
